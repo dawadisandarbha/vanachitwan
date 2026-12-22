@@ -1,0 +1,20 @@
+﻿body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f4f7f5;
+}
+
+.site-header {
+    background: #14281d;
+    color: #fff;
+    padding: 14px 16px;
+}
+
+.hero {
+    border: 5px solid gold;
+    padding: 10px 5px 20px 30px;
+    margin: 10px 5px 20px 30px;
+    background: #1f3b2c;
+    color: #fff;
+    /* padding: 72px 16px; */
+}
