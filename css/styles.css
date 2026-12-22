@@ -1,20 +1,33 @@
-﻿body {
+﻿:root {
+    --bg-page: #f4f7f5;
+    --canopy-dark: #14281d;
+    --canopy-mid: #1f3b2c;
+    --terracotta: #a64725;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
     margin: 0;
     font-family: system-ui, sans-serif;
-    background: #f4f7f5;
+    background: var(--bg-page);
 }
 
 .site-header {
-    background: #14281d;
+    background: var(--canopy-dark);
     color: #fff;
     padding: 14px 16px;
 }
 
 .hero {
-    border: 5px solid gold;
+    border: 5px solid var(--canopy-mid);
     padding: 10px 5px 20px 30px;
     margin: 10px 5px 20px 30px;
-    background: #1f3b2c;
+    background: var(--terracotta);
     color: #fff;
     /* padding: 72px 16px; */
 }
